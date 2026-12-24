@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Nunito:wght@400;700;800&display=swap");
+
+:root {
+  --navy: #1f2f6b;
+  --orange: #f7a823;
+  --cream: #fcf1dc;
+  --sky: #c0d4f2;
+  --white: #ffffff;
+
+  --font-head: "Grandstander", cursive;
+  --font-body: "Nunito", sans-serif;
+
+  --radius: 28px;
+  --space: 24px;
+}
